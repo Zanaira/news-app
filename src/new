@@ -1,0 +1,7 @@
+<Route path="/general"><News pagesize={5} country='us' category="general"/></Route>
+<Route path="/business"><News pagesize={5} country='us' category="business"/></Route>
+<Route path="/entertainment"><News pagesize={5} country='us' category="entertainment"/></Route>
+<Route path="/health"><News pagesize={5} country='us' category="health"/></Route>
+<Route path="/science"><News pagesize={5} country='us' category="science"/></Route>
+<Route path="/sports"><News pagesize={5} country='us' category="sports"/></Route>
+<Route path="/technology"><News pagesize={5} country='us' category="technology"/></Route>
